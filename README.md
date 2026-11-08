@@ -55,6 +55,7 @@ command has a different name, `# cmd: -` when it has none).
 | `starship` | `~/.config/starship/starship.toml` | |
 | `bat` | `~/.config/bat/{config,themes/}` | Catppuccin Mocha theme, also used by delta |
 | `lazygit` | `~/.config/lazygit/config.yml` | delta as diff renderer |
+| `fastfetch` | `~/.config/fastfetch/config.jsonc` | default modules; Terminal Font read from Ghostty, since fastfetch sees herdr as the terminal |
 | `gitconfig` | `~/.gitconfig` | **no `user.email`** — see below |
 | `git` | `~/.config/git/ignore` | global ignore |
 | `nvim` | `~/.config/nvim` | LazyVim; plugins bootstrap themselves on first launch |

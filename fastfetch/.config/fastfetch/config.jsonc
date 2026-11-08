@@ -1,0 +1,41 @@
+// fastfetch's default module list, with one change: the built-in TerminalFont
+// module reports nothing when the shell runs inside herdr (it asks herdr, not
+// the terminal under it), so the font is read from Ghostty's effective config.
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    {
+      "type": "command",
+      "key": "Terminal Font",
+      "text": "ghostty +show-config 2>/dev/null | sed -n 's/^font-family = //p' | head -n1"
+    },
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
+  ]
+}

@@ -10,6 +10,7 @@ herdr
 starship
 bat
 lazygit
+fastfetch
 gitconfig
 git
 nvim
