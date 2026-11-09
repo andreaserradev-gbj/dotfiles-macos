@@ -89,6 +89,16 @@ brew "lua-language-server"
 brew "marksman"
 brew "vtsls"
 
+# --- media ------------------------------------------------------------------
+# mpv also plays internet radio: `mpv <stream-url>`. pyradio (radio TUI) uses
+# it; PyPI's pyradio is stale (0.5), so install from GitHub. Its pyproject
+# omits the runtime deps (they live in requirements_pipx.txt), so pass them:
+#   uv tool install --with rich --with requests --with dnspython \
+#     --with psutil --with netifaces --with python-dateutil \
+#     --with charset-normalizer \
+#     git+https://github.com/coderholic/pyradio@<release-tag>
+brew "mpv"
+
 cask "ghostty"
 cask "visual-studio-code"
 cask "font-jetbrains-mono-nerd-font"
