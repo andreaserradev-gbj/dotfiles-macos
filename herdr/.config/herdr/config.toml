@@ -55,6 +55,18 @@ description = "lazygit in the pane's directory"
 width = "90%"
 height = "90%"
 
+# prefix+shift+y: dev-workflow dashboard TUI (`devdash`, zsh/40-functions.zsh),
+# next to lazygit on prefix+y. It is a shell function and node comes from nvm,
+# so it needs an interactive zsh. Scans the pane's directory unless
+# ~/.config/dev-dashboard/config.json sets scanDirs.
+[[keys.command]]
+key = "prefix+shift+y"
+type = "popup"
+command = 'cd "$HERDR_ACTIVE_PANE_CWD" && exec zsh -ic devdash'
+description = "dev-workflow dashboard"
+width = "90%"
+height = "90%"
+
 # prefix+f: open the focused pane's directory in Finder.
 [[keys.command]]
 key = "prefix+f"
