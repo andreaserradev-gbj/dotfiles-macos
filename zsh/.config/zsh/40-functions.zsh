@@ -24,6 +24,20 @@ fh() {
     history | fzf | pbcopy
 }
 
+# devdash — launch the dev-workflow plugin's dashboard TUI. The install path
+# carries the plugin version, so it is read from Claude Code's plugin registry
+# at call time instead of hardcoded. Extra args pass through (`--scan <dir>`).
+devdash() {
+    local registry="$HOME/.claude/plugins/installed_plugins.json" dir
+    dir=$(jq -r '."plugins"."dev-workflow@dev-workflow"[0].installPath // empty' \
+        "$registry" 2>/dev/null)
+    if [[ -z $dir || ! -f $dir/skills/dev-dashboard-tui/scripts/launch.sh ]]; then
+        print -u2 "devdash: dev-workflow plugin not found in $registry"
+        return 1
+    fi
+    bash "$dir/skills/dev-dashboard-tui/scripts/launch.sh" "$@"
+}
+
 # load-nvmrc — switch Node to the version in .nvmrc while walking the tree.
 # Installs the version on first sight. Without the chpwd hook in 90-final.zsh
 # this does nothing, so it is called explicitly once at shell start too.
