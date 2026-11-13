@@ -67,6 +67,16 @@ description = "dev-workflow dashboard"
 width = "90%"
 height = "90%"
 
+# prefix+shift+n: neovim on the pane's directory (`nv .`, zsh/30-aliases.zsh).
+# Through an interactive zsh so the alias resolves and LSPs get nvm's node.
+[[keys.command]]
+key = "prefix+shift+n"
+type = "popup"
+command = 'cd "$HERDR_ACTIVE_PANE_CWD" && exec zsh -ic "nv ."'
+description = "neovim in the pane's directory"
+width = "90%"
+height = "90%"
+
 # prefix+f: open the focused pane's directory in Finder.
 [[keys.command]]
 key = "prefix+f"
