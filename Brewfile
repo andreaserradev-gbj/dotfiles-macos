@@ -102,3 +102,8 @@ brew "mpv"
 cask "ghostty"
 cask "visual-studio-code"
 cask "font-jetbrains-mono-nerd-font"
+# Elgato Facecam settings + firmware; the camera itself works without it (UVC).
+# Installs a .pkg, so it needs sudo: run from an interactive terminal.
+# The .pkg bundles DisplayLink Manager (not needed for the Facecam); every
+# brew upgrade of this cask reinstalls it.
+cask "elgato-camera-hub"
