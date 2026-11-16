@@ -19,6 +19,7 @@ brew "ripgrep" # cmd: rg — nvim pickers + fzf
 brew "fd"
 brew "wget"
 brew "btop" # resource monitor (memory, CPU, processes)
+brew "poppler" # cmd: pdftoppm — PDF to image/text (pdftoppm, pdftotext); lets Claude Code read PDFs
 
 # --- shell ------------------------------------------------------------------
 brew "starship"
