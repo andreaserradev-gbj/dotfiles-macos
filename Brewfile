@@ -20,6 +20,7 @@ brew "fd"
 brew "wget"
 brew "btop" # resource monitor (memory, CPU, processes)
 brew "poppler" # cmd: pdftoppm — PDF to image/text (pdftoppm, pdftotext); lets Claude Code read PDFs
+brew "sops" # encrypted config files (KMS, age, PGP)
 
 # --- shell ------------------------------------------------------------------
 brew "starship"
