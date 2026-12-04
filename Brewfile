@@ -102,6 +102,10 @@ brew "vtsls"
 brew "mpv"
 
 cask "ghostty"
+# Herdr desktop app, beside brew "herdr" (the TUI): separate servers, no shared
+# agents. Its server, herdr-core (`hc`), is not in Homebrew: the app's Setup or
+# https://releases.herdr.dev/core/install.sh installs it into ~/.local/bin.
+cask "herdr-app"
 cask "visual-studio-code"
 cask "font-jetbrains-mono-nerd-font"
 # Elgato Facecam settings + firmware; the camera itself works without it (UVC).
