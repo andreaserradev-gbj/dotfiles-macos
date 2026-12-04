@@ -18,10 +18,6 @@ alias lg3='eza --tree --level=3 --icons --git --git-ignore'
 alias ll='eza -lg --icons'
 alias la='eza -lAg --icons'
 
-# bat as a pager-friendly cat. --paging=never because the terminal already
-# scrolls, and the theme resolves from bat's own config.
-alias cat='bat --paging=never'
-
 # zoxide under the name actually typed; the bare `z` stays for muscle memory
 # in scripts.
 if command -v zoxide >/dev/null 2>&1; then
