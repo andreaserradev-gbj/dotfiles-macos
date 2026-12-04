@@ -2,7 +2,8 @@
   "layouts": {
     "main": {
       "sidebar_button": "rail",
-      "space_marks": "color"
+      "space_marks": "letter",
+      "pane_gaps": "8"
     }
   },
   "zoom": 1.0,
