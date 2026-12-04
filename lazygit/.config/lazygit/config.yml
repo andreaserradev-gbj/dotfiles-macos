@@ -7,9 +7,24 @@
 # delta renders side-by-side (set in ~/.gitconfig's [delta]), so the diff
 # panel gets the room: a narrower side column and no command log (`@` shows it
 # for the session). For a full-screen diff: `0` to focus it, then `+` twice.
+
+# Catppuccin Mocha, the same colours snacks.nvim derives from the colorscheme when
+# lazygit opens inside nvim, so a standalone lazygit (terminal, Herdr) looks the same.
+# Nerd Font icons need a Nerd Font in the terminal (JetBrainsMono Nerd Font here).
 gui:
   sidePanelWidth: 0.2
   showCommandLog: false
+  nerdFontsVersion: "3"
+  theme:
+    activeBorderColor: ["#fab387", "bold"]
+    inactiveBorderColor: ["#89b4fa"]
+    searchingActiveBorderColor: ["#fab387", "bold"]
+    optionsTextColor: ["#89b4fa"]
+    selectedLineBgColor: ["#45475a"]
+    cherryPickedCommitFgColor: ["#89b4fa"]
+    cherryPickedCommitBgColor: ["#f2cdcd"]
+    unstagedChangesColor: ["#f38ba8"]
+    defaultFgColor: ["#cdd6f4"]
 git:
   diffRenderers:
     - type: stdinFilter
