@@ -52,6 +52,7 @@ command has a different name, `# cmd: -` when it has none).
 | `zsh` | `~/.zshenv`, `~/.zshrc`, `~/.config/zsh/*.zsh` | no framework; numbered modules are sourced in order |
 | `ghostty` | `~/.config/ghostty/config` | Ghostty reads the XDG path on macOS too |
 | `herdr` | `~/.config/herdr/config.toml` | keymap mirrors the zellij layout I had |
+| `herdr-app` | `~/.config/herdr-app/{keys.json,settings.json,themes/,mods/float-*/}` | only my files: the app keeps its docs, built-in layouts and mods, state and sockets in the same folder, and settings changes made in the app land here (it writes through the link). Catppuccin Mocha theme; `float-*` mods open lazygit, devdash and nvim floating over the tab (`alt-y`, `alt-shift-y`, `alt-shift-n`) |
 | `starship` | `~/.config/starship/starship.toml` | |
 | `bat` | `~/.config/bat/{config,themes/}` | Catppuccin Mocha theme, also used by delta |
 | `lazygit` | `~/.config/lazygit/config.yml` | delta as diff renderer |
@@ -132,6 +133,7 @@ zsh -i -l -c 'echo $EDITOR; whence -w lg hd nv'      # env + aliases
 zsh -i -l -c 'echo ${+functions[load-nvmrc]}'        # 1 = function loaded
 ghostty +validate-config                             # parses (silent, exit 0)
 herdr config check                                   # prints "config: ok"
+herdr-app check ~/.config/herdr-app/mods/float-lazygit # prints "check passed"
 bat --list-themes | grep -i catppuccin               # bat theme visible
 starship prompt                                      # prompt renders
 git config --get core.pager                          # delta
